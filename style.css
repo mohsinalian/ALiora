@@ -69,26 +69,27 @@ body {
   transition: transform ease-in-out 0.5s;
 }
 .menu-items {
-  margin-top: 70px;
+  margin-top: 40px;
+
   list-style: none;
 }
 .menu-items li {
-  margin-top: 10px;
+  margin-top: 15px;
 }
 .menu-item {
   color: var(--color-secondary);
   text-decoration: none;
-  margin: 30px;
+  margin: 25px;
 }
 .menu-close-btn {
-  position: absolute;
   cursor: pointer;
-  color: rgb(59, 59, 59);
+  color: var(--color-secondary);
   background: none;
   border: none;
-  margin-left: 20px;
-  font-size: 1.2rem;
-  margin-top: 20px;
+  position: relative;
+  float: right;
+  margin: 10px;
+  font-size: 1rem;
 }
 /* contact modal */
 
