@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="img/aliora-Web-icon.png"
+      type="image/x-icon"
+    />
+    <script
+      defer
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script defer src="script.js"></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/plyr/3.8.3/plyr.min.js"
+      integrity="sha512-Eeu7Wo2Jjbcc0N9faybH9EV8Fzoib0EBnibkNSehxBy55KKsR9PMvbGctyLEe3vla6J/UzEft5f2JZ9gYN55AQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Aliora</title>
+  </head>
+  <body>     
+    <!--slide menu  -->
+    <div class="menu">
+      <button class="menu-close-btn">&#x2716;</button>
+            <ul class="menu-items">
+          <li><a class="menu-item home" href="index.html">Home</a></li>
+          <li><a class="menu-item gifting-btn" href="#">Gifting</a></li>
+          <li><a class="menu-item" href="blogs.html">Blogs</a></li>
+          <li><a class="menu-item faq-scroll" href="#">FAQ's</a></li>
+          <li><a class="menu-item contact-btn" href="#">Contact</a></li>
+          <li><a class="menu-item" href="about.html">About</a></li>
+        </ul>
+  </div>
+    <!-- overlay -->
+    <div class="overlay hidden"></div>
+    <!--  -->
+
+    <div class="main-app">
+      <nav class="nav">
+        <a href="index.html"
+          ><img class="title-img" src="img/aliora-logo.png" alt="logo"
+        /></a>
+
+        <ul class="nav-items">
+          <li><a class="item home" href="index.html">Home</a></li>
+          <li><a class="item gifting-btn" href="#">Gifting</a></li>
+          <li><a class="item" href="blogs.html">Blogs</a></li>
+          <li><a class="item faq-scroll" href="#">FAQ's</a></li>
+          <li><a class="item contact-btn" href="#">Contact</a></li>
+          <li><a class="item" href="about.html">About</a></li>
+        </ul>
+        <button class="menu-btn"><img src="img/hamburger-menu-50.png" alt="Menu"></button>
+      </nav>
+
+      <!-- contact  window-->
+      <div class="contact-modal">
+        <button class="contact-modal-close modal-close">&#x2716;</button>
+        <h3 class="contact-modal-title">Get in Touch</h3>
+        <p class="contact-modal-para">Our Team is Available to Help!</p>
+        <!--  -->
+        <!-- -->
+
+        <!--  -->
+        <form id="contact-form">
+          <!-- To simplify the tutorial, the value is static. -->
+          <input type="hidden" name="time" value="Mar 10 2025 08:46" />
+          <label>Name</label>
+          <input
+            placeholder="Name"
+            class="emailNameInput input-field"
+            type="text"
+            name="name"
+            required
+          />
+          <label>Email</label>
+          <input
+            placeholder="Your Email"
+            class="your-email-input input-field"
+            type="email"
+            name="email"
+            required
+          />
+          <label>Subject</label>
+          <input
+            placeholder=" Subject"
+            class="input-subject input-field"
+            type="text"
+            name="title"
+            required
+          />
+          <label>Message</label>
+          <textarea
+            placeholder="Message"
+            id="email-body"
+            name="message"
+            required
+          ></textarea>
+          <input
+            class="contact-modal-email contact-modal-btn"
+            type="submit"
+            value="Send"
+          />
+        </form>
+        <!-- -->
+
+        <div class="email-sent hidden">
+          <p>Email Sent SucessFully</p>
+          <img src="img/mail-sent.gif" alt="sent" />
+        </div>
+
+        <!--  -->
+
+        <div class="contact-modal-social-btns-container">
+          <p class="contact-modal-social-tittle">
+            You can also reach us through
+          </p>
+          <button>
+            <a target="_blank" href="https://www.youtube.com/@Aliora-j4e5d"
+              ><img src="img/youtube-48.png" alt=""
+            /></a>
+          </button>
+          <button>
+            <a target="_blank" href="https://www.instagram.com/aliora_pk/"
+              ><img src="img/instagram-48.png" alt=""
+            /></a>
+          </button>
+          <button>
+            <a target="_blank" href="facebook.com"
+              ><img src="img/facebook-50.png" alt=""
+            /></a>
+          </button>
+        </div>
+      </div>
+      <!--  -->
+      <!-- gifting modal window -->
+
+      <div class="gifting-modal ">
+        <button class="gifting-model-close modal-close">&#x2716;</button>
+        <h3 class="gifting-model-title">Gifting</h3>
+
+        <p class="gifting-model-para">
+          Aliora also provide you option to <b>send gifts</b> to you loveones to
+          make your special moments even more special. We Wrap your gift with
+          Love and Care. You can <b>contact Us on WhatsApp now</b> to make this
+          special moments Eternal With Aliora.
+        </p>
+        <button class="gifting-btn-to-whatsApp">
+          Contact us <img src="img/whatsapp-50.webp" />
+        </button>
+                <div class="contact-modal-social-btns-container">
+          <p class="contact-modal-social-tittle">
+            You can also reach us through
+          </p>
+          <button>
+            <a target="_blank" href="https://www.youtube.com/@Aliora-j4e5d"
+              ><img src="img/youtube-48.png" alt=""
+            /></a>
+          </button>
+          <button>
+            <a target="_blank" href="https://www.instagram.com/aliora_pk/"
+              ><img src="img/instagram-48.png" alt=""
+            /></a>
+          </button>
+          <button>
+            <a target="_blank" href="facebook.com"
+              ><img  src="img/facebook-50.png" alt=""
+            /></a>
+          </button>
+        </div>
+      </div>
+      </div>
+
+      <!--  -->
+      <section class="header"></section>
+      <section class="products-section" id="product-section">
+        <h2 class="products-section-heading">Products</h2>
+        <div class="container">
+          <!--  -->
+          <!-- <div class="card">
+          <img src="img/p1.jpg" alt="Perfume" />
+          <div class="card-body">
+            <h2>Aliora Perfume</h2>
+            <p>A premium fragrance for those who love elegance and class.</p>
+            <div class="price">$59.99</div>
+            <a href="#" class="btn">Add to Cart</a>
+          </div>
+        </div> -->
+
+          <!-- <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div>
+      <div class="dummy-card"></div> -->
+        </div>
+      </section>
+
+      <!-- about section -->
+      <section class="video-section">
+        <!-- Accessible marquee -->
+        <div class="marquee">
+          <div class="marquee__inner">
+            <span class="marquee__item bold">Aliora</span>
+            <span class="marquee__item outline">Best perfumes</span>
+            <span class="marquee__item"
+              >More than perfume — it's philosophy</span
+            >
+            <!-- Repeat inside once to ensure no gap -->
+            <span class="marquee__item bold">Aliora</span>
+            <span class="marquee__item outline">Best perfumes</span>
+            <span class="marquee__item"
+              >More than perfume — it's philosophy</span
+            >
+          </div>
+        </div>
+
+        <video
+        
+          id="player"
+          playsinline
+          controls
+          data-poster="/path/to/poster.jpg"
+        >
+          <source  src="video/v1.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <div class="faq-section" id="faq-section">
+        <h2 class="faq-title">Frequently Asked Questions</h2>
+
+        <div class="faq">
+          <button>
+            What is Aliora?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-content">
+            <p>
+              Aliora is a modern brand that focuses on delivering quality and
+              stylish products with a timeless design.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <button>
+            Are Aliora perfumes long-lasting?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-content">
+            <p>
+              Yes, Aliora perfumes are crafted with carefully balanced notes to
+              ensure a long-lasting fragrance.
+            </p>
+          </div>
+        </div>
+        <div class="faq">
+          <button>
+            Can I trust Aliora as a brand?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-content">
+            <p>
+              Absolutely. Aliora is committed to delivering authentic,
+              high-quality fragrances with transparency and care. Every product
+              is crafted with premium ingredients and goes through strict
+              quality checks to ensure excellence. We value our customers’ trust
+              above all and guarantee a reliable shopping experience, secure
+              payments, and dedicated customer support.
+            </p>
+          </div>
+        </div>
+        <div class="faq">
+          <button>
+            How can I contact support?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-content">
+            <p>
+              You can contact us via email at aliora.team.pk@gmail.com or through our
+              contact form on the website.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Section -->
+      <footer>
+        <div class="footer-container">
+          <div class="footer-col">
+            <h3>Aliora</h3>
+            <p>
+              Aliora is a modern brand delivering timeless elegance and design
+              innovation with quality you can trust.
+            </p>
+            <div class="footer-socials">
+              <a target="_blank" href="https://www.facebook.com/profile.php?id=61580810919579"><img class="social-icons"  src="img/fb-50.png" alt="facebook"></a>
+              <a target="_blank" href="https://www.youtube.com/@Aliora-j4e5d"><img class="social-icons" src="img/yt-50.png" alt="YouTube"></a>
+              <a target="_blank" href="https://www.instagram.com/aliora_pk/"><img class="social-icons" src="img/insta-50.png" alt="instagram" ></a>
+              
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#product-section">Shop</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="blogs.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Customer Care</h3>
+            <ul>
+              <li><a href= "#">Contact Us</a></li>
+              <li><a href="#faq-section">FAQs</a></li>
+        
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+              <li>Email: aliora.team.pk@gmail.com</li>
+              <li>Phone: +92 300 1234567</li>
+              <li>Address: Multan, Pakistan</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 Aliora. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
