@@ -149,8 +149,9 @@ h1 {
 .Order-button {
   background-color: var(--color-secondary);
   cursor: pointer;
-  height: 30px;
-  width: 120px;
+  /* height: 30px; */
+  padding: 15px;
+  width: 200px;
   color: white;
   border: none;
   border-radius: 10px;
