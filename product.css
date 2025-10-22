@@ -135,6 +135,18 @@ h1 {
   margin-top: 4px;
   opacity: 0.6;
 }
+.product-size-btn-container {
+  margin-top: 10px;
+}
+.product-size-btn {
+  border: none;
+  background-color: var(--color-primary);
+  padding: 10px;
+  border-radius: 4px;
+}
+.active-size-btn {
+  border: 1px solid var(--color-secondary);
+}
 .product-price {
   font-size: 1.8rem;
   font-weight: bold;
