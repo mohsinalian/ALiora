@@ -53,6 +53,7 @@ const allProducts = [
     imgCh03: "img/01-3.webp",
     name: "Portal",
     price: "PKR 2450.00",
+    price30: "PKR 1750.00",
     subtitle: "A premium fragrance for those who love elegance and class.",
     forGender: "FOR MEN",
     subDescription:
@@ -72,6 +73,7 @@ const allProducts = [
     imgCh03: "img/02-3.webp",
     name: "Vibe",
     price: "PKR 3000.00",
+    price30: "PKR 2100.00",
     subtitle: "Energy in Every Note.",
     subDescription:
       "Unleash your inner drive with a scent that keeps up with your spirit — fresh, confident, and unstoppable. 30ml Bottle price is 2100.00 pkr",
@@ -93,6 +95,7 @@ const allProducts = [
     imgCh03: "img/03-3.webp",
     name: "Liora",
     price: "PKR 2450.00",
+    price30: "PKR 1750.00",
     forGender: "FOR MEN",
     subtitle: "The Spark of Attraction.",
     subDescription:
@@ -113,6 +116,7 @@ const allProducts = [
     imgCh03: "img/04-3.webp",
     name: "Roselith",
     price: "PKR 2700.00",
+    price30: "PKR 1900.00",
     subtitle: "Where Grace Meets Bloom.",
     subDescription:
       "A delicate dance of floral elegance — soft, radiant, and effortlessly feminine. 30ml Bottle price is 1900.00 pkr",
@@ -133,6 +137,8 @@ const allProducts = [
     imgCh03: "img/05-3.webp",
     name: "Super Nova",
     price: "PKR 2350.00",
+    price30: "PKR 1650.00",
+
     subtitle: "Bold. Timeless. Magnetic.",
     subDescription:
       "A fragrance that defines confidence — refined yet daring, crafted for the man who leaves a lasting mark wherever he goes.  30ml Bottle price is 1650.00 pkr",
@@ -152,7 +158,9 @@ const allProducts = [
     imgCh02: "img/06-2.webp",
     imgCh03: "img/06-3.webp",
     name: "White Sky",
-    price: "PKR 2450.00",
+    price: "PKR 2850.00",
+    price30: "PKR 1999.00",
+
     subtitle: "Fearless Freshness. Endless Power.",
     subDescription:
       "A scent that captures the spirit of bold ambition — sharp, vibrant, and unstoppable like the wild within you. 30ml Bottle price is 1699.00 pkr",
@@ -173,6 +181,8 @@ const allProducts = [
     imgCh03: "img/07-3.webp",
     name: "Dream Lady",
     price: "PKR 2400.00",
+    price30: "PKR 1650.00",
+
     subtitle: "Whispers of Love, Wrapped in Elegance.",
     subDescription:
       "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
@@ -186,6 +196,72 @@ const allProducts = [
     Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
     longevity: "Up to 8–10 hours",
     id: 7,
+  },
+  {
+    img: "img/08.webp",
+    imgCh02: "img/08-2.webp",
+    imgCh03: "img/08-3.webp",
+    name: "Jade Aura",
+    price: "PKR 2450.00",
+    price30: "PKR 1750.00",
+
+    subtitle: "Whispers of Love, Wrapped in Elegance.",
+    subDescription:
+      "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
+    forGender: "FOR WOMEN",
+
+    description:
+      "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
+    pdTitle: "Aliora — Dream lady",
+    Tnotes: "Hyacinth, Ylang-Ylang, Galbanum, Raspberry, Peach and Apricot",
+    Mnotes: "Jasmine and Rose",
+    Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
+    longevity: "Up to 8–10 hours",
+    id: 8,
+  },
+  {
+    img: "img/09.webp",
+    imgCh02: "img/09-2.webp",
+    imgCh03: "img/09-3.webp",
+    name: "Crave",
+    price: "PKR 2450.00",
+    price30: "PKR 1750.00",
+
+    subtitle: "Whispers of Love, Wrapped in Elegance.",
+    subDescription:
+      "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
+    forGender: "FOR WOMEN",
+
+    description:
+      "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
+    pdTitle: "Aliora — Dream lady",
+    Tnotes: "Hyacinth, Ylang-Ylang, Galbanum, Raspberry, Peach and Apricot",
+    Mnotes: "Jasmine and Rose",
+    Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
+    longevity: "Up to 8–10 hours",
+    id: 9,
+  },
+  {
+    img: "img/10.webp",
+    imgCh02: "img/10-2.webp",
+    imgCh03: "img/10-3.webp",
+    name: "The Milionaire",
+    price: "PKR 2450.00",
+    price30: "PKR 1750.00",
+
+    subtitle: "Whispers of Love, Wrapped in Elegance.",
+    subDescription:
+      "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
+    forGender: "FOR WOMEN",
+
+    description:
+      "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
+    pdTitle: "Aliora — Dream lady",
+    Tnotes: "Hyacinth, Ylang-Ylang, Galbanum, Raspberry, Peach and Apricot",
+    Mnotes: "Jasmine and Rose",
+    Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
+    longevity: "Up to 8–10 hours",
+    id: 10,
   },
 ];
 
