@@ -15,6 +15,10 @@ const topNote = document.querySelector(".top-note");
 const baseNote = document.querySelector(".base-note");
 const midNote = document.querySelector(".middle-note");
 const forGen = document.querySelector(".product-customer-gender");
+const productSizeBtn = document.querySelectorAll(".product-size-btn");
+const productSizeBtn50 = document.querySelector(".btn-50ml");
+const productSizeBtn30 = document.querySelector(".btn-30ml");
+
 console.log(mainImg);
 const display = function (data) {
   // set image
@@ -28,6 +32,22 @@ const display = function (data) {
   productSubtitle.textContent = data.subtitle;
   // set price
   productPrice.textContent = data.price;
+  let setPrice = function (e) {
+    if (e.target.classList.contains("btn-30ml")) {
+      productPrice.textContent = data.price30;
+      console.log(e.target);
+      e.target.classList.add("active-size-btn");
+      productSizeBtn50.classList.remove("active-size-btn");
+    } else {
+      productPrice.textContent = data.price;
+      e.target.classList.add("active-size-btn");
+      productSizeBtn30.classList.remove("active-size-btn");
+    }
+  };
+  // price according to product
+
+  productSizeBtn.forEach((btn) => btn.addEventListener("click", setPrice));
+
   // descirption title
   pdTitle.textContent = data.pdTitle;
   // setgender
@@ -40,6 +60,7 @@ const display = function (data) {
   midNote.textContent = data.Mnotes;
   baseNote.textContent = data.Bnotes;
 };
+console.log(productSizeBtn);
 
 // Get the query parameter from the URL
 document.addEventListener("DOMContentLoaded", () => {
