@@ -37,11 +37,14 @@ const display = function (data) {
       productPrice.textContent = data.price30;
       console.log(e.target);
       e.target.classList.add("active-size-btn");
+      mainImg.src = data.imgCh03;
+
       productSizeBtn50.classList.remove("active-size-btn");
     } else {
       productPrice.textContent = data.price;
       e.target.classList.add("active-size-btn");
       productSizeBtn30.classList.remove("active-size-btn");
+      mainImg.src = data.img;
     }
   };
   // price according to product
@@ -60,19 +63,41 @@ const display = function (data) {
   midNote.textContent = data.Mnotes;
   baseNote.textContent = data.Bnotes;
 };
-console.log(productSizeBtn);
+
+// changeImage
+const imgChangeOnClick = function (data, e) {
+  if (e.target.classList.contains("img-change"))
+    document.getElementById("main-img").src = e.target.src;
+  if (e.target.classList.contains("img03")) {
+    productSizeBtn50.classList.remove("active-size-btn");
+    productPrice.textContent = data.price30;
+    productSizeBtn30.classList.add("active-size-btn");
+  } else {
+    productSizeBtn50.classList.add("active-size-btn");
+    productPrice.textContent = data.price;
+    productSizeBtn30.classList.remove("active-size-btn");
+  }
+};
+const imgBtnContainer = document.querySelector(".btn-container");
 
 // Get the query parameter from the URL
 document.addEventListener("DOMContentLoaded", () => {
   const productData = sessionStorage.getItem("product");
   if (productData) {
     const product = JSON.parse(productData);
-    console.log("Received Product:", product);
-    console.log(product.img);
+
     // Use the product data to populate the page
     const img = document.querySelector(".img1");
     // img.src = product.img;
     display(product);
+
+    //
+    // changeImage
+
+    imgBtnContainer.addEventListener(
+      "click",
+      imgChangeOnClick.bind(null, product)
+    );
   } else {
     console.log("No product data found!");
   }
@@ -81,14 +106,6 @@ document.addEventListener("DOMContentLoaded", () => {
 //
 //
 //  // / / // / / / // / / / // / / // /
-// changeImage
-const imgBtnContainer = document.querySelector(".btn-container");
-imgBtnContainer.addEventListener("click", function (e) {
-  if (e.target.classList.contains("img-change"))
-    document.getElementById("main-img").src = e.target.src;
-  console.log(e);
-  console.log(e.src);
-});
 
 // dropdown
 document.addEventListener("DOMContentLoaded", () => {
