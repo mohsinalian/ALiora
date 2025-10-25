@@ -208,7 +208,7 @@ const allProducts = [
     subtitle: "Whispers of Love, Wrapped in Elegance.",
     subDescription:
       "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
-    forGender: "FOR WOMEN",
+    forGender: "FOR MEN",
 
     description:
       "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
@@ -230,7 +230,7 @@ const allProducts = [
     subtitle: "Whispers of Love, Wrapped in Elegance.",
     subDescription:
       "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
-    forGender: "FOR WOMEN",
+    forGender: "FOR MEN",
 
     description:
       "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
@@ -252,7 +252,7 @@ const allProducts = [
     subtitle: "Whispers of Love, Wrapped in Elegance.",
     subDescription:
       "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
-    forGender: "FOR WOMEN",
+    forGender: "FOR MEN",
 
     description:
       "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
@@ -413,3 +413,4 @@ closeMenuBtn.addEventListener(
   "click",
   () => (slideMenu.style.transform = "translateX(100%)")
 );
+
