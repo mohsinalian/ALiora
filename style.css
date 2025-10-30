@@ -365,6 +365,10 @@ body {
 
   margin-bottom: 15px;
 }
+.price-span {
+  opacity: 0.8;
+  font-size: 13px;
+}
 
 .btn {
   display: inline-block;
@@ -776,3 +780,4 @@ footer {
     height: 200px;
   }
 }
+
