@@ -238,7 +238,7 @@ const allProducts = [
     Tnotes: "Sichuan Pepper, Ginger and Citruses",
     Mnotes: "JCashmere Wood, Leather and Rosemary",
     Bnotes: "Mahogany, Musk and Patchouli",
-    longevity: "Longevity : Up to7–9 hours",
+    longevity: "Longevity : Up to 7–9 hours",
     id: 9,
   },
   {
@@ -413,3 +413,4 @@ closeMenuBtn.addEventListener(
   "click",
   () => (slideMenu.style.transform = "translateX(100%)")
 );
+
