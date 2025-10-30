@@ -64,7 +64,7 @@ const allProducts = [
     Tnotes: "Grapefruit, Caraway, Rosemary",
     Mnotes: "Heliotrope, Coriander, Vodka",
     Bnotes: "Tonka Bean, Musk, Vetiver",
-    longevity: "Up to 8–10 hours",
+    longevity: "Longevity : Up to 6–8 hours",
     id: 1,
   },
   {
@@ -86,7 +86,7 @@ const allProducts = [
       "Bergamot, Lemon, Pineapple, Pink Pepper, Blackcurrant, Plum, Mandarin",
     Mnotes: "Rose, Geranium, Jasmine, Lily of the valley",
     Bnotes: " Cedarwood, Patchouli, Ambergris, Tonka, Vanilla, Musk",
-    longevity: "Up to 9–12 hours",
+    longevity: "Longevity : Up to 6–8 hours",
     id: 2,
   },
   {
@@ -107,7 +107,7 @@ const allProducts = [
     Tnotes: "Apple, Lemon, Bergamot and Orange Blossom",
     Mnotes: "Rose, Teak Wood and Patchouli",
     Bnotes: "Vanilla and Musk",
-    longevity: "Up to 7–9 hours",
+    longevity: "Longevity : Up to 6–7 hours",
     id: 3,
   },
   {
@@ -128,7 +128,7 @@ const allProducts = [
     Tnotes: " Peony, Citruses and Mandarin Orange",
     Mnotes: "Osmanthus and Rose",
     Bnotes: "Sandalwood and Patchouli.",
-    longevity: "Up to 6–8 hours",
+    longevity: "Longevity : Up to 7–9 hours",
     id: 4,
   },
   {
@@ -150,7 +150,7 @@ const allProducts = [
     Tnotes: "Lavender, Pineapple, Bergamot and Lemon Verbena",
     Mnotes: "Red Apple, Geranium, Coumarin and Rose",
     Bnotes: "Tonka Bean and Sandalwood.",
-    longevity: "Up to 8–10 hours",
+    longevity: "Longevity : Up to 7–8 hours",
     id: 5,
   },
   {
@@ -164,7 +164,7 @@ const allProducts = [
     subtitle: "Fearless Freshness. Endless Power.",
     subDescription:
       "A scent that captures the spirit of bold ambition — sharp, vibrant, and unstoppable like the wild within you. 30ml Bottle price is 1699.00 pkr",
-    forGender: "UNISEX",
+    forGender: "FOR MEN",
 
     description:
       "White Sky is a fragrance born from strength and clarity. It opens with a burst of citrus and grapefruit zest, awakening the senses with a surge of energy. As it settles, soft amber and woody undertones create a balanced harmony between freshness and depth — a reminder that true power lies in calm confidence. Designed for those who dare to rise above limits and shine under any sky, it’s the scent of victory and vitality. This invigorating creation finds its essence in the iconic Bulgari Tiger, reflecting its fearless freshness with a refined, modern twist.",
@@ -172,7 +172,7 @@ const allProducts = [
     Tnotes: "Clove and Lemon",
     Mnotes: "Milk, Rose and Davana",
     Bnotes: "Amber, Frankincense, Patchouli and Labdanum.",
-    longevity: "Up to 8–10 hours",
+    longevity: "Longevity : Up to 8–10 hours",
     id: 6,
   },
   {
@@ -194,7 +194,7 @@ const allProducts = [
     Tnotes: "Hyacinth, Ylang-Ylang, Galbanum, Raspberry, Peach and Apricot",
     Mnotes: "Jasmine and Rose",
     Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
-    longevity: "Up to 8–10 hours",
+    longevity: "Longevity : Up to 7–9 hours",
     id: 7,
   },
   {
@@ -205,18 +205,18 @@ const allProducts = [
     price: "PKR 2450.00",
     price30: "PKR 1750.00",
 
-    subtitle: "Whispers of Love, Wrapped in Elegance.",
+    subtitle: "A symphony of freshness and modern elegance.",
     subDescription:
-      "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
+      "Jade Aura embodies confidence and calm in perfect balance. Its fresh green notes meet warm woods and musk, creating a fragrance that feels both uplifting and timeless — a modern classic reborn. 30ml Bottle price is 1650.00 pkr",
     forGender: "FOR MEN",
 
     description:
-      "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
-    pdTitle: "Aliora — Dream lady",
-    Tnotes: "Hyacinth, Ylang-Ylang, Galbanum, Raspberry, Peach and Apricot",
-    Mnotes: "Jasmine and Rose",
-    Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
-    longevity: "Up to 8–10 hours",
+      "Jade Aura is a serene expression of modern sophistication — fresh, confident, and effortlessly alluring. The fragrance begins with a crisp burst of green mandarin and saffron, awakening the senses with pure vibrance. At its heart lies a graceful blend of iris and cedar, evoking balance between calmness and strength. As it settles, a soft trace of amber and musk unfolds, leaving behind a warm, magnetic trail that feels both comforting and captivating. Every note reflects the poise of a spirit that shines quietly yet powerfully. This captivating creation draws its inspiration from the timeless Mania, reimagining its refined energy in a contemporary, jade-toned aura.",
+    pdTitle: "Aliora — Jade Aura",
+    Tnotes: " Mandarin Orange, Saffron and Citrus Leaves",
+    Mnotes: "Cedar and Vetiver",
+    Bnotes: " Musk and Amber",
+    longevity: "Longevity : Up to 6–7 hours",
     id: 8,
   },
   {
@@ -227,18 +227,18 @@ const allProducts = [
     price: "PKR 2450.00",
     price30: "PKR 1750.00",
 
-    subtitle: "Whispers of Love, Wrapped in Elegance.",
+    subtitle: "A bold blend of charm and confidence.",
     subDescription:
-      "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
+      "Crave captures the magnetic allure of the modern man — effortlessly stylish, confident, and driven. With fresh citrus opening and a sensual woody base, it embodies sophistication that leaves a lasting impression. 30ml Bottle price is 1650.00 pkr",
     forGender: "FOR MEN",
 
     description:
-      "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
-    pdTitle: "Aliora — Dream lady",
-    Tnotes: "Hyacinth, Ylang-Ylang, Galbanum, Raspberry, Peach and Apricot",
-    Mnotes: "Jasmine and Rose",
-    Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
-    longevity: "Up to 8–10 hours",
+      "Crave is a statement of refined masculinity — bold, fresh, and irresistibly confident. The fragrance opens with sparkling notes of bergamot and mandarin, introducing an invigorating brightness that commands attention. At its heart, spicy cardamom and cedarwood blend seamlessly, revealing a depth that’s both warm and charismatic. As it settles, smooth amber and musk wrap the senses in a comforting yet powerful trail that lingers with quiet strength. Every note reflects a man who leads with style and substance. This captivating creation draws its inspiration from the iconic David Beckham fragrance, bringing its magnetic charm to life in a modern, confident form.",
+    pdTitle: "Aliora — Crave",
+    Tnotes: "Sichuan Pepper, Ginger and Citruses",
+    Mnotes: "JCashmere Wood, Leather and Rosemary",
+    Bnotes: "Mahogany, Musk and Patchouli",
+    longevity: "Longevity : Up to7–9 hours",
     id: 9,
   },
   {
@@ -249,18 +249,18 @@ const allProducts = [
     price: "PKR 2450.00",
     price30: "PKR 1750.00",
 
-    subtitle: "Whispers of Love, Wrapped in Elegance.",
+    subtitle: "Where luxury meets irresistible power",
     subDescription:
-      "A fragrance that captures the heart — soft, floral, and irresistibly graceful. 30ml Bottle price is 1650.00 pkr",
+      "The Millionaire embodies the spirit of success and desire. With its blend of spicy warmth and golden sweetness, it’s a fragrance that defines confidence, ambition, and timeless allure — made for those who dare to stand out. 30ml Bottle price is 1650.00 pkr",
     forGender: "FOR MEN",
 
     description:
-      "Dream Lady is a poetic blend that celebrates the charm of a woman’s essence — gentle yet captivating. The fragrance opens with sparkling notes of citrus and rose petals that flow into a heart of jasmine and lily, creating a floral harmony that feels both romantic and timeless. As it settles, warm amber and musk embrace the skin with a lingering touch of sweetness and serenity. Every note tells a story of affection, beauty, and elegance. This mesmerizing creation draws its inspiration from the enchanting Rasasi Romance, bringing its tender allure to life in a modern, dreamy form.",
-    pdTitle: "Aliora — Dream lady",
+      "The Millionaire is the scent of ambition — bold, luxurious, and unapologetically magnetic. It opens with a dazzling fusion of blood mandarin and peppermint, sparking an instant rush of energy and charm. The heart reveals spicy cinnamon and rose absolute, creating a rich and captivating contrast that speaks of confidence and charisma. As it settles, the warmth of amber, leather, and patchouli leaves a trail of golden sophistication that lingers long after you’ve left the room. Every note tells the story of power wrapped in elegance. This commanding creation draws its inspiration from the legendary Paco Rabanne One Million, reimagining its opulent spirit in a modern, millionaire-worthy expression.",
+    pdTitle: "Aliora — The Milionaire",
     Tnotes: "Hyacinth, Ylang-Ylang, Galbanum, Raspberry, Peach and Apricot",
     Mnotes: "Jasmine and Rose",
     Bnotes: "Powdery Notes, Musk, Sandalwood, Amber and Cedar.",
-    longevity: "Up to 8–10 hours",
+    longevity: "Longevity : Up to 6–8 hours",
     id: 10,
   },
 ];
@@ -273,7 +273,7 @@ allProducts.forEach((product) => {
           <div class="card-body">
             <h2>${product.name}</h2>
             <p>${product.subtitle}</p>
-            <div class="price">${product.price}</div>
+            <div class="price"><span class="price-span">from</span> ${product.price30}</div>
             <a href="product.html" class="btn">Order Now</a>
           </div>
         </div>`;
@@ -413,4 +413,3 @@ closeMenuBtn.addEventListener(
   "click",
   () => (slideMenu.style.transform = "translateX(100%)")
 );
-
