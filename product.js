@@ -18,6 +18,7 @@ const forGen = document.querySelector(".product-customer-gender");
 const productSizeBtn = document.querySelectorAll(".product-size-btn");
 const productSizeBtn50 = document.querySelector(".btn-50ml");
 const productSizeBtn30 = document.querySelector(".btn-30ml");
+const longevity = document.querySelector(".longevity");
 
 console.log(mainImg);
 const display = function (data) {
@@ -62,6 +63,8 @@ const display = function (data) {
   topNote.textContent = data.Tnotes;
   midNote.textContent = data.Mnotes;
   baseNote.textContent = data.Bnotes;
+  // set longevity
+  longevity.textContent = data.longevity;
 };
 
 // changeImage
