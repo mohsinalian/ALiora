@@ -48,6 +48,24 @@ const card = document.querySelector(".card");
 // products loader
 const allProducts = [
   {
+    img: "img/00-1.webp",
+    imgCh02: "img/00-2.webp",
+    imgCh03: "img/00-3.webp",
+    name: "Testors",
+    price: "PKR 1150.00",
+    price30: "PKR 1150.00",
+    subtitle: "Enjoy Multiple Fragrances at Once!",
+    forGender: "Testor",
+    subDescription: "You can Choose any five testers!",
+    description: "Five Fabulous Fragrances that will make you a addict. ",
+    pdTitle: "Aliora — Samples",
+    Tnotes: "Grapefruit, Caraway, Rosemary",
+    Mnotes: "Heliotrope, Coriander, Vodka",
+    Bnotes: "Tonka Bean, Musk, Vetiver",
+    longevity: "Longevity : Up to 6–8 hours Avg",
+    id: 0,
+  },
+  {
     img: "img/01.webp",
     imgCh02: "img/01-2.webp",
     imgCh03: "img/01-3.webp",
@@ -265,7 +283,10 @@ const allProducts = [
   },
 ];
 
-const productContainer = document.querySelector(".container");
+const productContainerMen = document.querySelector(".container-men");
+const productContainerWomen = document.querySelector(".container-women");
+const productContainerTestor = document.querySelector(".container-testor");
+console.log(productContainerMen);
 
 allProducts.forEach((product) => {
   let html = `        <div  class="card" data-product-id=${product.id}>
@@ -277,8 +298,13 @@ allProducts.forEach((product) => {
             <a href="product.html" class="btn">Order Now</a>
           </div>
         </div>`;
-
-  productContainer.insertAdjacentHTML("beforeend", html);
+  if (product.forGender == "Testor") {
+    productContainerTestor.insertAdjacentHTML("beforeend", html);
+  } else if (product.forGender == "FOR MEN") {
+    productContainerMen.insertAdjacentHTML("beforeend", html);
+  } else if (product.forGender == "FOR WOMEN") {
+    productContainerWomen.insertAdjacentHTML("beforeend", html);
+  }
 });
 
 // window.addEventListener("load", function () {
@@ -413,4 +439,3 @@ closeMenuBtn.addEventListener(
   "click",
   () => (slideMenu.style.transform = "translateX(100%)")
 );
-
