@@ -1,6 +1,6 @@
-// const productSection = document.querySelector(".section-product");
+const productSection = document.querySelector(".section-product");
 
-// const body = document.querySelector("body");
+const body = document.querySelector("body");
 const mainImg = document.getElementById("main-img");
 const productName = document.querySelector(".product-name");
 const productSubtitle = document.querySelector(".product-subtitle");
@@ -22,6 +22,10 @@ const longevity = document.querySelector(".longevity");
 
 console.log(mainImg);
 const display = function (data) {
+  // for testor
+  if (data.forGender === "Testor") {
+    productSizeBtn.forEach((btn) => btn.classList.add("hidden"));
+  }
   // set image
   mainImg.src = data.img;
   imgchange01.src = data.img;
