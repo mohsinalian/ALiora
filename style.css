@@ -280,18 +280,28 @@ body {
 }
 
 /* products section */
+.products-section {
+  margin: 30px;
+}
 
 .products-section-heading {
   color: var(--color-secondary);
   font-size: 2.5rem;
   margin-top: 20px;
+
   text-align: center;
 }
 
 .container {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: start;
+}
+.catageory-heading {
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+  color: var(--color-secondary);
+  margin-top: 30px;
 }
 /* dummy card */
 /* 
@@ -780,4 +790,3 @@ footer {
     height: 200px;
   }
 }
-
