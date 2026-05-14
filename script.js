@@ -370,13 +370,13 @@ const allInputFields = document.querySelectorAll(".input-field");
 const inputMessage = document.querySelector("#email-body");
 
 emailjs.init({
-  publicKey: "jqgqHAo92SSMVzvz6",
+  publicKey: "5OOgEEOakxzyeqWYS",
 });
 
 (function () {
   // https://dashboard.emailjs.com/admin/account
   emailjs.init({
-    publicKey: "jqgqHAo92SSMVzvz6",
+    publicKey: "5OOgEEOakxzyeqWYS",
   });
 })();
 
