@@ -298,7 +298,7 @@ allProducts.forEach((product) => {
             <a href="product.html" class="btn">Order Now</a>
           </div>
         </div>`;
-  if (product.forGender == "Testor") {
+  if (product.forGender == "Tester") {
     productContainerTestor.insertAdjacentHTML("beforeend", html);
   } else if (product.forGender == "FOR MEN") {
     productContainerMen.insertAdjacentHTML("beforeend", html);
