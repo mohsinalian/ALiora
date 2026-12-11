@@ -55,7 +55,7 @@ const allProducts = [
     price: "PKR 1150.00",
     price30: "PKR 1150.00",
     subtitle: "Enjoy Multiple Fragrances at Once!",
-    forGender: "Testor",
+    forGender: "Tester",
     subDescription: "You can Choose any five testers!",
     description: "Five Fabulous Fragrances that will make you a addict. ",
     pdTitle: "Aliora — Samples",
