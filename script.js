@@ -51,7 +51,7 @@ const allProducts = [
     img: "img/00-1.webp",
     imgCh02: "img/00-2.webp",
     imgCh03: "img/00-3.webp",
-    name: "Testors",
+    name: "Testers",
     price: "PKR 1150.00",
     price30: "PKR 1150.00",
     subtitle: "Enjoy Multiple Fragrances at Once!",
