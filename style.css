@@ -527,7 +527,26 @@ body {
   padding: 15px;
   max-height: 300px;
 }
-
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  background: linear-gradient(
+    180deg,
+    rgba(201, 167, 106, 0.12),
+    rgba(63, 42, 29, 0.03)
+  );
+  flex-shrink: 0;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.faq-img-cn {
+  display: grid;
+  grid-template-columns: 15% 85%;
+}
 /* Footer Styling */
 
 footer {
